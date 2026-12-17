@@ -1,0 +1,22 @@
+{
+ "name": "Bisu",
+ "short_name": "Bisu",
+ "start_url": "/bisu-privacy/app/",
+ "scope": "/bisu-privacy/app/",
+ "display": "standalone",
+ "background_color": "#FBF7F2",
+ "theme_color": "#FF5E3A",
+ "icons": [
+  {
+   "src": "/bisu-privacy/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/bisu-privacy/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
