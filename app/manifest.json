@@ -4,7 +4,7 @@
  "start_url": "/bisu-privacy/app/",
  "scope": "/bisu-privacy/app/",
  "display": "standalone",
- "background_color": "#FBF7F2",
+ "background_color": "#FFFFFF",
  "theme_color": "#FF5E3A",
  "icons": [
   {
